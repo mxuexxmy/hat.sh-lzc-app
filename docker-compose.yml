@@ -1,0 +1,6 @@
+services:
+  Hat.sh:
+    image: shdv/hat.sh:latest
+    container_name: Hat.sh
+    ports:
+      - 8002:80

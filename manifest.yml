@@ -1,0 +1,19 @@
+lzc-sdk-version: "0.1"
+name: Hat.sh
+package: xyz.mxue.hatsh
+version: 0.0.1
+description: Hat.sh 是一个 Web 应用程序，可在浏览器中提供安全的本地文件加密。它快速、安全，并使用具有分块 AEAD 流加密/解密的现代加密算法。
+homepage: https://github.com/sh-dv/hat.sh
+author: sh-dv
+application:
+  subdomain: hatsh
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://Hat.sh.xyz.mxue.hatsh.lzcapp:80/
+services:
+  Hat.sh:
+    image: registry.lazycat.cloud/mxuexxmy/shdv/hat.sh:41141a03779b3de4

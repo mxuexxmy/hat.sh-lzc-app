@@ -1,0 +1,28 @@
+{
+  "name": "Hat.sh",
+  "package": "xyz.mxue.hatsh",
+  "description": "Hat.sh 是一个 Web 应用程序，可在浏览器中提供安全的本地文件加密。它快速、安全，并使用具有分块 AEAD 流加密/解密的现代加密算法。",
+  "homepage": "https://github.com/sh-dv/hat.sh",
+  "author": "sh-dv",
+  "app_features": [],
+  "subdomain": "hatsh",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "Hat.sh_8002_80": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_shdv_hat.sh_latest": {
+    "originalImage": "shdv/hat.sh:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/shdv/hat.sh:41141a03779b3de4",
+    "timestamp": "2025-03-02T12:01:05.534Z"
+  }
+}
